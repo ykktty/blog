@@ -1,15 +1,62 @@
+[[main]]
+    name = "主页"
+    url = "/"
+    weight = 1
+
+    [main.params]
+        icon = "home"
+
+
+[[main]]
+    name = "科研"
+    url = "/research/"
+    weight = 2
+
+    [main.params]
+        icon = "categories"
+
+
+[[main]]
+    name = "生活"
+    url = "/life/"
+    weight = 3
+
+    [main.params]
+        icon = "user"
+
+
+[[main]]
+    name = "投资"
+    url = "/invest/"
+    weight = 4
+
+    [main.params]
+        icon = "link"
+
+
+[[main]]
+    name = "归档"
+    url = "/archives/"
+    weight = 5
+
+    [main.params]
+        icon = "archives"
+
+
+[[main]]
+    name = "关于"
+    url = "/about/"
+    weight = 6
+
+    [main.params]
+        icon = "user"
+
+
+
 [[social]]
     identifier = "github"
-    name       = "GitHub"
-    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
+    name = "GitHub"
+    url = "https://github.com/ykktty"
 
     [social.params]
         icon = "brand-github"
-
-[[social]]
-    identifier = "twitter"
-    name       = "Twitter"
-    url        = "https://twitter.com"
-
-    [social.params]
-        icon = "brand-twitter"

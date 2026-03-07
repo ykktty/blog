@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>博客 on Ziyang Yao</title>
+        <link>http://localhost:1313/tags/%E5%8D%9A%E5%AE%A2/</link>
+        <description>Recent content in 博客 on Ziyang Yao</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sat, 07 Mar 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/%E5%8D%9A%E5%AE%A2/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>我的第一篇博客</title>
+            <link>http://localhost:1313/research/first-post/</link>
+            <pubDate>Sat, 07 Mar 2026 00:00:00 +0000</pubDate>
+            <guid>http://localhost:1313/research/first-post/</guid>
+            <description>&lt;p&gt;这是我博客的第一篇文章。&lt;/p&gt;&#xA;&lt;p&gt;未来这个博客主要记录三类内容：&lt;/p&gt;&#xA;&lt;h2 id=&#34;科研学习&#34;&gt;科研学习&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;遥感、AI、论文阅读、实验记录&lt;/p&gt;&#xA;&lt;h2 id=&#34;生活&#34;&gt;生活&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;日常思考与成长&lt;/p&gt;&#xA;&lt;h2 id=&#34;投资&#34;&gt;投资&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;投资学习与市场观察&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

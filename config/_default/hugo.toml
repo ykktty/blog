@@ -1,22 +1,20 @@
-baseURL = "https://demo.stack.cai.im/"
-languageCode = "en-us"
-title = "Hugo Theme Stack"
+baseURL = "https://blog.ziyangyao.com/"
+languageCode = "zh-cn"
+title = "Ziyang Yao"
 theme = "hugo-theme-stack"
 
-# Theme i18n support
-# See i18n folder for available languages
-defaultContentLanguage = "en"
-
-# Set hasCJKLanguage to true if DefaultContentLanguage is a CJK language
-# This will make .Summary and .WordCount behave correctly for CJK languages
-hasCJKLanguage = false
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
 
 [pagination]
-    pagerSize = 5
+    pagerSize = 10
 
 [permalinks]
     post = "/p/:slug/"
     page = "/:slug/"
 
 [services.disqus]
-    shortname = "hugo-theme-stack"
+    shortname = ""
+
+[outputs]
+    home = ["HTML", "RSS", "JSON"]

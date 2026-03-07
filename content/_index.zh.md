@@ -1,8 +1,4 @@
 ---
-menu:
-    main:
-        name: 主页
-        weight: -100
-        params:
-            icon: home
+title: "主页"
+description: "Ziyang Yao 的个人博客"
 ---
