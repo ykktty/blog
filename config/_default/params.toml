@@ -3,11 +3,11 @@ rssFullContent = true
 favicon        = "img/avatar.png"
 
 [footer]
-    since = 2020
+    since = 2026
 
 [sidebar]
-    emoji    = "✏️"
-    subtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    emoji    = ""
+    subtitle = "信仰科学与爱 只对自由忠诚"
     avatar   = "img/avatar.png"
 
 [article]
